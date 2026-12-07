@@ -1,0 +1,42 @@
+[
+  {
+    "source_url": "/docs/faq",
+    "source_title": "FAQ",
+    "nav_section": "Docs",
+    "converted_file": "faq.mdx",
+    "status": "done",
+    "notes": ""
+  },
+  {
+    "source_url": "/docs/intro",
+    "source_title": "Welcome",
+    "nav_section": "Docs",
+    "converted_file": "intro.mdx",
+    "status": "done",
+    "notes": ""
+  },
+  {
+    "source_url": "/docs/shipping",
+    "source_title": "Shipping",
+    "nav_section": "Docs",
+    "converted_file": "shipping.mdx",
+    "status": "done",
+    "notes": ""
+  },
+  {
+    "source_url": "/docs/subscriptions",
+    "source_title": "Subscriptions",
+    "nav_section": "Docs",
+    "converted_file": "subscriptions.mdx",
+    "status": "done",
+    "notes": ""
+  },
+  {
+    "source_url": "/docs/brewing/french-press",
+    "source_title": "French press",
+    "nav_section": "brewing",
+    "converted_file": "brewing/french-press.mdx",
+    "status": "done",
+    "notes": ""
+  }
+]

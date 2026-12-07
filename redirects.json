@@ -1,0 +1,6 @@
+[
+  {
+    "source": "/docs/:slug*",
+    "destination": "/:slug*"
+  }
+]

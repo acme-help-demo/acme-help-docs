@@ -1,0 +1,36 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Acme Coffee Club",
+  "description": "Fresh-roasted coffee, delivered on your schedule",
+  "colors": {
+    "primary": "#2e8555"
+  },
+  "logo": {
+    "light": "/images/logo.svg",
+    "dark": "/images/logo.svg"
+  },
+  "favicon": "/images/favicon.ico",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Docs",
+        "pages": [
+          "intro",
+          "shipping",
+          "subscriptions",
+          "faq",
+          {
+            "group": "Brewing guides",
+            "pages": [
+              "brewing/french-press"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": {
+    "$ref": "./redirects.json"
+  }
+}
